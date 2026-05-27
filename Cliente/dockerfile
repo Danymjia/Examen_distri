@@ -1,0 +1,14 @@
+# Dockerfile del cliente
+
+#Imagen de python
+FROM python:latest
+
+#Copia el archivo al contenedor
+COPY cliente.py .
+
+#Puerto del contenedor
+EXPOSE 8001
+
+#Ejecutar el cliente
+CMD ["python", "cliente.py"]
+

@@ -1,0 +1,14 @@
+# Dockerfile del server
+
+#Imagen de python
+FROM python:latest
+
+#Copia el archivo al contenedor
+COPY server.py .
+
+#Puerto del contenedor
+EXPOSE 8000
+
+#Ejecutar el servidor
+CMD ["python", "server.py"]
+
